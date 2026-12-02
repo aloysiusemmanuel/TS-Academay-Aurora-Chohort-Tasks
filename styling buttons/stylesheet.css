@@ -1,6 +1,6 @@
 body{
     background-color: #f0f0f0;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family:'Poppins', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 a{
@@ -29,6 +29,19 @@ p span{
     margin: 10px;
     font-size: 16px;
     font-weight: bold;
+    cursor: pointer;
+}
+
+.cart:hover{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border: 2px solid rgb(255, 216, 20);
+}
+
+.cart:active{
+    background-color: rgb(242, 81, 81);
+    color: white;
+    border: none;
 }
 
 .buy-now{
@@ -100,7 +113,7 @@ p span{
     width: 120px;
     color: white;
     font-size: 16px;
-    font-family:'Segoe UI';
+    font-family:'Poppins', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
     border-radius: 4px;
     margin: 10px;
@@ -113,7 +126,7 @@ p span{
     width: 120px;
     color: rgb(108, 117, 125);
     font-size: 16px;
-    font-family:'Segoe UI';
+    font-family:'Poppins', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
     border-radius: 4px;
     margin: 10px;
