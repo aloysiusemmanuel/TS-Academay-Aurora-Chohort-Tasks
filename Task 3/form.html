@@ -1,99 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML form Task</title>
-    <link rel="stylesheet" href="form.css">
-</head>
-<body>
-    <section class="form-section">
-        <h1>
-            My Feed Back HTML Form
-        </h1>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML form Task</title>
+        <link rel="stylesheet" href="form.css">
+    </head>
+    <body>
+        <section class="form-section">
+            <h1>
+                My Feed Back HTML Form
+            </h1>
 
-        <form class="class-form">
-            <label for="fname" class="form-label">First Name</label>
-            <input type="text" placeholder="your name"> <br><br>
-            <label for="lname" class="form-label">Last Name</label>
-            <input type="text" placeholder="Last Name"> <br><br>
-            <label for="email" class="form-label">Your Email</label>
-            <input type="email" name="email" placeholder="email"><br><br>
-            
-            <label for="sex" class="form-label">What is your sex?</label>
-            <select name="sex" id="">
-                <option value="male">Male</option>
-                <option value="female">Female</option>
-            </select> <br>
+            <form class="class-form">
+                <fieldset class="label-form">
+                    <label for="fname">First Name</label>
+                    <input type="text" placeholder="your name" required>
+                    <label for="lname" class="form-label">Last Name</label>
+                    <input type="text" placeholder="Last Name" required> 
+                    <label for="email" class="form-label">Your Email</label>
+                    <input type="email" name="email" placeholder="email" required>
+                </fieldset>
 
-            <p>
-                <strong>Please select the best options that applies to you:</strong>
-                <ul>
-                    <li>
-                        <label for="student">I am a Student</label>
-                        <input type="radio" name="form">
-                    </li>
-                    <li>
-                        <label for="graduate">I am a Graduate</label>
-                        <input type="radio" name="form">
-                    </li>
-                </ul>
-            </p>
+                <fieldset class="class-select">
+                    <label for="gender" class="form-label">What is your sex?</label>
+                    <select name="sex" id="" class="select-option">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
 
-            <p>
-                <strong>
-                    Please select the best options that applies to you:
-                </strong>
+                    <p>
+                        <strong>Please select the best options that applies to you:</strong>
+                        <ul class="class-list">
+                            <li>
+                                <label for="student">I am a Student</label>
+                                <input type="radio" name="form">
+                            </li>
+                            <li>
+                                <label for="graduate">I am a Graduate</label>
+                                <input type="radio" name="form">
+                            </li>
+                        </ul>
+                    </p>
 
-                <ul>
-                    <li>
-                        <label for="newsletter">Post me newsletter via my Email</label>
-                        <input type="checkbox" name="form">
-                    </li>
-                    <li>
-                        <label for="Whatsapp">Send me messages via my Whatsapp</label>
-                        <input type="checkbox" name="form">
-                    </li>
-                    <li>
-                        <label for="call">Call me when there are offers</label>
-                        <input type="checkbox" name="form">
-                    </li>
-                </ul>
-            </p>
+                    <p>
+                        <strong>
+                            Please select the best options that applies to you:
+                        </strong>
 
-            <p>
-                <strong>
-                    How did you hear about me?
-                </strong>
-                <ul>
-                    <li>
-                        <a href="#facebook">Facebook</a>
-                        <input type="checkbox">
-                    </li>
-                    <li>
-                        <a href="#twitter">Twitter</a>
-                        <input type="checkbox">
-                    </li>
-                    <li>
-                        <a href="#Instagram">Instagram</a>
-                        <input type="checkbox">
-                    </li>
-                    <li>
-                        <a href="#linkedIn">LinkedIn</a>
-                        <input type="checkbox">
-                    </li>
-                </ul>
-            </p>
+                        <ul class="class-list">
+                            <li>
+                                <label for="newsletter">Post me newsletter via my Email</label>
+                                <input type="checkbox" name="form">
+                            </li>
+                            <li>
+                                <label for="Whatsapp">Send me messages via my Whatsapp</label>
+                                <input type="checkbox" name="form">
+                            </li>
+                            <li>
+                                <label for="call">Call me when there are offers</label>
+                                <input type="checkbox" name="form">
+                            </li>
+                        </ul>
+                    </p>
+                </fieldset>
 
-            <P>
-                <strong>
-                    Thank you for taking your time to fill this form
-                </strong>
-                <div class="div-btn">
-                    <button class="btn" type="submit">Submit</button>
-                    <button class="btn" type="reset">reset</button>
-                </div>
-            </P>
-        </form>
-    </section>
-</body>
+                <fieldset>
+                    <p>
+                        <strong>
+                            How did you hear about me?
+                        </strong>
+                        <ul class="class-list">
+                            <li>
+                                <a href="#facebook">Facebook</a>
+                                <input type="checkbox">
+                            </li>
+                            <li>
+                                <a href="#twitter">Twitter</a>
+                                <input type="checkbox">
+                            </li>
+                            <li>
+                                <a href="#Instagram">Instagram</a>
+                                <input type="checkbox">
+                            </li>
+                            <li>
+                                <a href="#linkedIn">LinkedIn</a>
+                                <input type="checkbox">
+                            </li>
+                        </ul>
+                    </p>
+
+                    <P>
+                        <strong>
+                            Thank you for taking your time to fill this form
+                        </strong>
+                        <div class="div-btn">
+                            <button class="btn" type="submit">Submit</button>
+                            <button class="btn" type="reset">Reset</button>
+                        </div>
+                    </P>
+                </fieldset>
+            </form>
+        </section>
+    </body>
+</html>
