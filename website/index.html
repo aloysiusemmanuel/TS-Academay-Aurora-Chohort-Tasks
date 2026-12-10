@@ -3,104 +3,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wire frame with HTML</title>
+    <title>DoctMeet</title>
     <link rel="stylesheet" href="style.css">
-    
 </head>
 <body>
-    <div class="container">
-        <!-- Header -->
-        <div class="header">
+    <!-- Header -->
+    <header>
+        <div class="logo">Doct<span class="logo-span">Meet</span></div>
+        <nav>
+            <ul><a href="#">Home</a></ul>
+            <ul><a href="#">Doctors</a></ul>
+            <ul><a href="#">Products</a></ul>
+            <ul><a href="#">Pricing</a></ul>
+        </nav>
+        <button type="button" class="contact-btn">Contact</button>
+    </header>
+    <hr>
 
-            <div class="logo">
-                Emmelac<span>.</span>Dev
-            </div>
-
-            <div class="nav-link">
-                <a href="#">About</a>
-                <a href="#">Skills</a>
-                <a href="#">Project</a>
-                <a href="#">Contact</a>
-            </div>
-        </div>
-
+    <!-- Main Section -->
+    <main>
         <!-- Hero Section -->
-
-        <div class="hero-section">
-            <div class="about-section">
+         <section class="hero-section">
+            <div class="hero-right">
                 <h1>
-                    I am Aloysius Emmanuel
+                    YOUR PATH TO HEALTH & HAPPINESS!
                 </h1>
 
-                <p>Creative Software Developer</p>
+                <p class="hero-para">
+                    This involves detailing the signs and symptoms a patient experiences, 
+                    such as coughing, fever, fatigue.
+                </p>
+
+                <a href="#" class="hero-btn">EXPLORE THE APP</a>
             </div>
 
-            <div class="img-rh-section">
-                <img src="images/web.avif" alt="">
+            <div class="hero-left">
+                <img src="images/web.avif" alt="man-web">
             </div>
-        </div>
+         </section>
 
-        <!-- Skills Section -->
+         <section class="card-section">
+            <!-- card 1 -->
+            <div class="cards">
+                <h2>
+                    Join Communinty
+                </h2>
 
-        <div class="skill-section">
-            <div class="skills">
-                <img src="images/html.avif" alt="">
+                <p>
+                    Healthy habits today, for a healthier tommorrow
+                </p>
+
+                <div class="card-img-sect">
+                    <img src="images/web.avif" alt="">
+                    <a href="#">Organic Active Users</a>
+                </div>
             </div>
-            <div class="skills">
-                <img src="images/css.avif" alt="">
+
+            <!-- cards 2 -->
+            <div class="cards">
+                <h2>
+                    Instant Service
+                </h2>
+
+                <p>
+                    Good health enables individuals to fulfill their potential, pursue their life
+                </p>
+
+                <div class="card-img-sect">
+                    <img src="images/web.avif" alt="">
+                    <a href="#">Get A Specialist</a>
+                </div>
+            
             </div>
-            <div class="skills">
-                <img src="images/javascript.avif" alt="">
+            <!-- card 3 -->
+            <div class="cards">
+                <h2>
+                    Choose Plan
+                </h2>
+
+                <p>
+                    Healthy habits today, for a healthier tommorrow
+                </p>
+                <hr>
+                <p>
+                    Health is not a static state but a process
+                </p>
             </div>
-            <div class="skills">
-                <img src="images/nodejs_render.jpg" alt="">
-            </div>
-        </div>
 
-        <!-- Project Section -->
+         </section>
 
-        <div class="project-section">
-            <div class="projects">Project 1</div>
-            <div class="projects">Project 2</div>
-            <div class="projects">Project 3</div>
-            <div class="projects">Project 4</div>
-        </div>
+    </main>
 
-        <!-- Footer -->
+    <!-- Footer -->
+    <footer>
 
-        <div class="footer">
-
-            <!-- contact form -->
-             <div class="form">
-                <form>
-                    <div class="name-form">
-                        <label for="name">Name</label>
-                        <input type="text" placeholder="your name">
-                    </div>
-                    
-                    <div class="email-form">
-                        <label for="email">Email</label>
-                        <input type="email" placeholder="your email">
-                    </div>
-
-                    <div class="textarea-form">
-                        <label for="textarea">Message</label>
-                        <textarea name="" id="" rows="5" cols="30" placeholder="Type Your Message"></textarea>
-                    </div>
-
-                    <div class="submit-btn">Submit</div>
-                </form>
-             </div>
-
-             <!-- social networks -->
-              <div class="social-network">
-                <a href="http://#" target="_blank" rel="noopener noreferrer">facebook</a>
-                <a href="http://#" target="_blank" rel="noopener noreferrer">X</a>
-                <a href="http://#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="http://#" target="_blank" rel="noopener noreferrer">GitHub</a>
-              </div>
-        </div>
-    </div>
-    
+    </footer>
 </body>
 </html>
