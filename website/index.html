@@ -1,36 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DoctMeet</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- Header -->
     <header>
         <div class="logo">Doct<span class="logo-span">Meet</span></div>
         <nav>
-            <ul><a href="#">Home</a></ul>
-            <ul><a href="#">Doctors</a></ul>
-            <ul><a href="#">Products</a></ul>
-            <ul><a href="#">Pricing</a></ul>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Doctors</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Pricing</a></li>
+            </ul>
+            <button type="button" class="contact-btn">Contact</button>
         </nav>
-        <button type="button" class="contact-btn">Contact</button>
     </header>
     <hr>
 
     <!-- Main Section -->
+
     <main>
         <!-- Hero Section -->
-         <section class="hero-section">
+        <section class="hero-section">
             <div class="hero-right">
                 <h1>
-                    YOUR PATH TO HEALTH & HAPPINESS!
+                    YOUR <span><img src="images/doctor.jpg" alt="doctors communicating" width="50" height="50"
+                            style="border-radius:50%;"></span>PATH TO HEALTH & HAPPINESS!
                 </h1>
 
                 <p class="hero-para">
-                    This involves detailing the signs and symptoms a patient experiences, 
+                    This involves detailing the signs and symptoms a patient experiences,
                     such as coughing, fever, fatigue.
                 </p>
 
@@ -38,59 +44,95 @@
             </div>
 
             <div class="hero-left">
-                <img src="images/web.avif" alt="man-web">
+                <img src="images/nurse.png" alt="man-web">
+                <img src="images/health-plan.jpg" alt="">
             </div>
-         </section>
+        </section>
 
-         <section class="card-section">
-            <!-- card 1 -->
-            <div class="cards">
-                <h2>
-                    Join Communinty
-                </h2>
+        <!-- Featured Card -->
 
-                <p>
-                    Healthy habits today, for a healthier tommorrow
-                </p>
+        <section class="featured-card">
 
-                <div class="card-img-sect">
-                    <img src="images/web.avif" alt="">
-                    <a href="#">Organic Active Users</a>
-                </div>
-            </div>
+            <!-- First Class -->
 
-            <!-- cards 2 -->
-            <div class="cards">
-                <h2>
-                    Instant Service
-                </h2>
+            <ul class="cards">
+                <li class="card-item">
+                    <article class="card">
+                        <header class="card-header">
+                            <h2 class="card-heading">
+                                Join Community
+                            </h2>
+                            <img src="images/community.svg" alt="" class="card-icons">
+                        </header>
 
-                <p>
-                    Good health enables individuals to fulfill their potential, pursue their life
-                </p>
+                        <p class="card-para">
+                            Healthy Habits Today, for a healthier tommorrow.
+                        </p>
 
-                <div class="card-img-sect">
-                    <img src="images/web.avif" alt="">
-                    <a href="#">Get A Specialist</a>
-                </div>
-            
-            </div>
-            <!-- card 3 -->
-            <div class="cards">
-                <h2>
-                    Choose Plan
-                </h2>
+                        <figure class="card-figure">
+                            <img src="images/join-community.jpg" alt="" class="card-img">
+                            <figcaption class="card-caption">
+                                Organic Active Users
+                            </figcaption>
+                        </figure>
+                    </article>
+                </li>
+            </ul>
 
-                <p>
-                    Healthy habits today, for a healthier tommorrow
-                </p>
-                <hr>
-                <p>
-                    Health is not a static state but a process
-                </p>
-            </div>
+            <!-- Second Card -->
 
-         </section>
+            <ul class="cards">
+                <li class="card-item">
+                    <article class="card">
+                        <header class="card-header">
+                            <h2 class="card-heading">
+                                Instant Service
+                            </h2>
+                            <img src="images/instant-service.svg" alt="" class="card-icons">
+                        </header>
+
+                        <p class="card-para">
+                            Good health enbles individuals to fulfill their potential, pursue their life.
+                        </p>
+
+                        <figure class="card-figure">
+                            <img src="images/instant-service.jpg" alt="" class="card-img">
+                            <figcaption class="card-caption">
+                                Organic Active Users
+                            </figcaption>
+                        </figure>
+                    </article>
+                </li>
+            </ul>
+
+            <!-- Third Card -->
+
+            <ul class="cards">
+                <li class="card-item">
+                    <article class="card">
+                        <header class="card-header">
+                            <h2 class="card-heading">
+                                Choose A Plan
+                            </h2>
+                            <img src="images/health-plan.svg" alt="" class="card-icons">
+                        </header>
+
+                        <p class="card-para">
+                            Good Health Enables Individual to live long.
+                            <hr>
+                            Health is not a static state but a process
+                        </p>
+
+                        <figure class="card-figure">
+                            <img src="images/health-plan.jpg" alt="" class="card-img">
+                            <figcaption class="card-caption">
+                                Organic Active Users
+                            </figcaption>
+                        </figure>
+                    </article>
+                </li>
+            </ul>
+        </section>
 
     </main>
 
@@ -99,4 +141,5 @@
 
     </footer>
 </body>
+
 </html>
